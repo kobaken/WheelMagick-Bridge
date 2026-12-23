@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Privacy Policy — WheelMagick</title>
+  <meta name="description" content="Privacy Policy for WheelMagick (English and Japanese).">
+  <style>
+    :root {
+      --bg: #000000;
+      --surface: #0e0e11;
+      --surface-2: #16161b;
+      --border: #26262e;
+      --text: #f3f4f6;
+      --muted: #9ca3af;
+      --accent: #f59e0b;
+    }
+    * { box-sizing: border-box; }
+    html, body {
+      margin: 0;
+      padding: 0;
+      background: var(--bg);
+      color: var(--text);
+      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Hiragino Sans", "Noto Sans JP", sans-serif;
+      line-height: 1.7;
+      -webkit-font-smoothing: antialiased;
+    }
+    a { color: var(--accent); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    .container {
+      max-width: 820px;
+      margin: 0 auto;
+      padding: 32px 20px 72px;
+    }
+    header {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      padding-bottom: 24px;
+      border-bottom: 1px solid var(--border);
+    }
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+    .wheel-mark {
+      width: 34px;
+      height: 34px;
+      border-radius: 50%;
+      background: conic-gradient(#ef4444, #f59e0b, #22c55e, #38bdf8, #a855f7, #ef4444);
+      padding: 3px;
+      flex-shrink: 0;
+    }
+    .wheel-mark::after {
+      content: "";
+      display: block;
+      width: 100%;
+      height: 100%;
+      border-radius: 50%;
+      background: var(--bg);
+    }
+    .brand-title { font-size: 1.2rem; font-weight: 700; letter-spacing: 0.04em; }
+    .brand-sub { font-size: 0.78rem; color: var(--muted); letter-spacing: 0.06em; text-transform: uppercase; }
+    nav { display: flex; align-items: center; gap: 14px; flex-wrap: wrap; }
+    .nav-link { font-size: 0.9rem; color: var(--muted); }
+    .nav-link:hover, .nav-link.active { color: var(--text); text-decoration: none; }
+    .card {
+      margin-top: 28px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 28px;
+    }
+    h1 { font-size: 1.55rem; margin: 0 0 6px; }
+    .date { font-size: 0.86rem; color: var(--muted); margin-bottom: 20px; }
+    h2 { font-size: 1.04rem; margin: 20px 0 6px; color: var(--text); }
+    p { margin: 0 0 10px; color: var(--muted); font-size: 0.95rem; }
+    footer {
+      margin-top: 40px;
+      padding-top: 20px;
+      border-top: 1px solid var(--border);
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 12px;
+      font-size: 0.85rem;
+      color: var(--muted);
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="brand">
+        <div class="wheel-mark" aria-hidden="true"></div>
+        <div>
+          <div class="brand-title">WheelMagick</div>
+          <div class="brand-sub">Privacy Policy</div>
+        </div>
+      </div>
+      <nav>
+        <a class="nav-link" href="index.html">Support &amp; Setup / サポート</a>
+        <a class="nav-link active" href="privacy.html">Privacy Policy / プライバシーポリシー</a>
+      </nav>
+    </header>
+
+    <article class="card" lang="en">
+      <h1>Privacy Policy — WheelMagick</h1>
+      <div class="date">Effective Date: December 2, 2026</div>
+
+      <h2>1. Data Collection &amp; Advertising (Free Version)</h2>
+      <p>WheelMagick itself does not collect, store, or transmit personal information to our own servers. The free version displays banner and interstitial ads via Google AdMob. Depending on your App Tracking Transparency (ATT) consent, Google AdMob may process device identifiers, diagnostics, and ad interaction data to deliver and measure ads. Unlocking WheelMagick Pro (one-time purchase) permanently removes all ads and stops ad requests.</p>
+
+      <h2>2. Local Network Access</h2>
+      <p>WheelMagick requests Local Network (Bonjour / mDNS) permission solely to discover and communicate with the optional WheelMagick Mac Bridge running on your local Wi-Fi network to send color grading (CDL) parameters to DaVinci Resolve. No data ever leaves your local network.</p>
+
+      <h2>3. Local Storage</h2>
+      <p>App preferences and custom color presets you create are stored exclusively on your device using local app storage (UserDefaults).</p>
+
+      <h2>4. In-App Purchases</h2>
+      <p>Optional one-time Pro upgrades are processed securely by Apple through StoreKit. We do not receive or store your payment information.</p>
+
+      <h2>5. Contact</h2>
+      <p>For support or privacy inquiries, please open an issue on <a href="https://github.com/kobaken/WheelMagick-Bridge/issues">GitHub Issues</a>.</p>
+    </article>
+
+    <article class="card" lang="ja">
+      <h1>プライバシーポリシー — WheelMagick</h1>
+      <div class="date">改定日：2026年12月2日</div>
+
+      <h2>1. 収集する情報および広告配信（無料版）</h2>
+      <p>WheelMagick 本体では、個人情報や操作ログを当方のサーバーへ収集・送信しません。無料版では Google AdMob を用いてバナー広告およびインタースティシャル広告を配信しており、App Tracking Transparency（ATT）の許可状況に応じて、Google AdMob が広告配信・効果測定のために端末情報や広告識別子等を処理する場合があります。Pro 版（買い切り）を購入いただくと、すべての広告が完全に非表示となり、広告リクエストも停止されます。</p>
+
+      <h2>2. ローカルネットワーク権限の利用目的</h2>
+      <p>本アプリは、同一 Wi-Fi ネットワーク上で動作する任意の Mac ブリッジ（WheelMagick Mac Bridge）を自動検出（Bonjour）し、カラーグレーディング（CDL）パラメータのみをローカル送信する目的でのみローカルネットワークを使用します。通信内容が外部サーバーへ送信されることはありません。</p>
+
+      <h2>3. 端末内保存</h2>
+      <p>アプリ設定およびユーザーが作成したカスタムプリセットは、お使いの端末のローカル領域（UserDefaults）のみに保存されます。</p>
+
+      <h2>4. アプリ内課金</h2>
+      <p>Pro 版（買い切り）の決済はすべて Apple の StoreKit により安全に処理され、当方が決済情報を取得・保持することはありません。</p>
+
+      <h2>5. お問い合わせ</h2>
+      <p>サポートおよびプライバシーに関するお問い合わせは、<a href="https://github.com/kobaken/WheelMagick-Bridge/issues">GitHub Issues</a> よりご連絡ください。</p>
+    </article>
+
+    <footer>
+      <div>© 2026 MarbleMagick</div>
+      <div><a href="index.html">Back to Support &amp; Setup / サポートへ戻る</a></div>
+    </footer>
+  </div>
+</body>
+</html>
